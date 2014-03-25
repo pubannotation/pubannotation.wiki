@@ -29,5 +29,5 @@ This command will update db/schema.rb, then commit the change.
 ##Launch the *delayed_job* worker
 `RAILS_ENV=production script/delayed_job start`
 
-##Launch the PubAnnotation server
+##Launch the *PubAnnotation* server
 `RAILS_ENV=production rails server`
