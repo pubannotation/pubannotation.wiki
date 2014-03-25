@@ -26,7 +26,7 @@ You can overwrite config/initializers/devise.rb and modify like below.
 `rake db:migrate` 
 This command will update db/schema.rb, then commit the change.
 
-##Launch the delayed_job worker
+##Launch the *delayed_job* worker
 `RAILS_ENV=production script/delayed_job start`
 
 ##Launch the PubAnnotation server
