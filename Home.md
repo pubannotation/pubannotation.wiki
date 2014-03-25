@@ -8,7 +8,7 @@ Welcome to the pubannotation wiki!
 ## Install the gems
 `bundle install`
 
-##Setup the Devise gem
+##Setup the *Devise* gem
 `rails generate devise:install`
 This command will to overwrite config/initializers/devise.rb and config/locales/devise.en.yml.
 DO NOT overwrite config/locales/devise.en.yml.
