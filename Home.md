@@ -33,16 +33,15 @@ This command will update db/schema.rb, then commit the change.
 `RAILS_ENV=production rails server`
 
 ##Backup
-Edit config/backup/pubann_backup.rb
+Edit config/backup/pubann_backup.rb  
 [Database - backup gem documentation](http://meskyanichi.github.io/backup/v3/databases/)
 
-###Manual backup.
-` backup perform -t pubann_backup --config_file '(rails_root)/config/backup/config.rb'`
+###Manual backup
+`backup perform -t pubann_backup --config_file '(rails_root)/config/backup/config.rb'`  
 [Performing Backups](http://meskyanichi.github.io/backup/v3/performing-backups/)
 
 ###Cron backup with whenever gem
 Edit config/shedule.rb
-
-[Example schedule.rb file](https://github.com/javan/whenever#example-schedulerb-file)
-Execute whenever command
+[Example schedule.rb file](https://github.com/javan/whenever#example-schedulerb-file)  
+Execute whenever command  
 `bundle exec whenever -i`
