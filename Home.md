@@ -17,7 +17,7 @@ You can overwrite config/initializers/devise.rb and modify like below.
 
 **Line 32, 123, 182**
 
-`config.case_insensitive_keys = [ :email ] `  to  `config.case_insensitive_keys = [ :login ]`
+`config.authentication_keys = [ :email ] `  to  `config.authentication_keys = [ :login ]`
 
 **Line 138**
 
