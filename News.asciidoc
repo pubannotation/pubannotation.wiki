@@ -1,5 +1,7 @@
 :toc:
 
+toc::[]
+
 == news1
 blah
 
