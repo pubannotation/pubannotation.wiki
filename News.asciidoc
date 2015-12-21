@@ -1,3 +1,5 @@
+:toc
+
 == news1
 blah
 
